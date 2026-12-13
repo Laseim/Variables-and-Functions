@@ -1,4 +1,4 @@
-## 1. How did you approach creating more flexible functions with parameters?
+# 1. How did you approach creating more flexible functions with parameters?
 I approached creating flexible functions by using parameters to allow the same function to work with different values instead of hardcoding information. 
 This made my functions reusable and easier to work with. For example, I could pass different names, prices, or other values into a function and get different 
 results without having to rewrite the function each time.
